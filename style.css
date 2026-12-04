@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+:root{--bg:#080d1b;--panel:#111a2d;--panel2:#17243a;--text:#f3f7ff;--muted:#9aabc4;--cyan:#27e7f2;--blue:#4388ff;--purple:#9b6cff}
+*{box-sizing:border-box}
+html{min-height:100%;background:#080d1b url('img.jpg') center/cover fixed no-repeat;color:var(--text);text-align:center;font-family:'Rajdhani',Arial,sans-serif;overflow-x:hidden}
+body{min-height:100vh;margin:0;padding:28px 18px;background:linear-gradient(135deg,rgba(5,10,24,.94),rgba(7,18,37,.91))}
+h1,h2,h3{font-family:'Orbitron',Arial,sans-serif;text-shadow:0 4px 22px rgba(0,0,0,.55);color:#fff}
+a{text-decoration:none;color:inherit}
+.home-shell{width:min(1040px,100%);margin:0 auto;text-align:left}
+.brand-header{display:flex;align-items:center;gap:16px;padding:14px 0 24px;border-bottom:1px solid rgba(126,178,255,.18)}
+.brand-mark{width:58px;height:58px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#06101e;font:900 17px Orbitron;box-shadow:0 0 28px rgba(39,231,242,.25)}
+.brand-mark span{color:#fff}
+.brand-copy{flex:1}.eyebrow{margin:0 0 4px;color:var(--cyan);font:700 10px Orbitron;letter-spacing:2px}
+.brand-copy h1{margin:0;font-size:clamp(20px,4vw,28px);letter-spacing:2px}.brand-subtitle{margin:5px 0 0;color:var(--muted);font-size:12px;letter-spacing:2px;font-weight:700}
+.status-pill{border:1px solid rgba(39,231,242,.3);border-radius:30px;padding:8px 13px;color:#b9faff;font:600 10px Orbitron;letter-spacing:1px}
+.status-pill span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#47f6a6;margin-right:7px;box-shadow:0 0 10px #47f6a6}
+.hero{padding:48px 0 34px}.hero-tag{display:inline-block;padding:7px 11px;border:1px solid rgba(39,231,242,.35);border-radius:4px;color:var(--cyan);font:600 10px Orbitron;letter-spacing:1.6px}
+.hero h2{font-size:clamp(30px,6vw,54px);line-height:1.16;margin:17px 0 12px;letter-spacing:-1px}.hero h2 span{color:var(--cyan);text-shadow:0 0 24px rgba(39,231,242,.3)}
+.hero>p{font-size:18px;color:#b5c4d9;margin:0}
+.firmware-section{padding:24px;border:1px solid rgba(123,169,235,.18);border-radius:18px;background:linear-gradient(145deg,rgba(17,26,45,.94),rgba(10,19,36,.94));box-shadow:0 20px 70px rgba(0,0,0,.3)}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:20px}.section-heading h2{font-size:21px;margin:0}.section-note{font:600 9px Orbitron;color:#778ba9;letter-spacing:1.4px}
+.firmware-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.firmware-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:125px;padding:17px 18px;border:1px solid rgba(120,159,215,.18);border-radius:12px;background:linear-gradient(145deg,#1a2942,#111c31);color:white;text-align:left;cursor:pointer;font-family:'Rajdhani',Arial,sans-serif;transition:transform .2s,border-color .2s,box-shadow .2s}
+.firmware-card:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 10px 28px rgba(39,231,242,.12)}
+.firmware-card.featured{background:linear-gradient(135deg,rgba(27,104,133,.65),rgba(39,53,111,.85));border-color:rgba(39,231,242,.55)}
+.card-icon{font-size:19px;color:var(--cyan);margin-bottom:9px}.card-title{font:700 13px Orbitron;letter-spacing:.2px}.card-desc{font-size:14px;color:#9eafc9;margin-top:5px}.card-arrow{position:absolute;right:15px;top:13px;color:#8198b8;font-size:18px}
+.restore-card{grid-column:2}
+.compatibility-note{margin:17px 0 0;color:#8192ac;font-size:13px}
+.site-footer{display:grid;grid-template-columns:1fr 2fr;gap:14px;align-items:center;margin-top:25px;padding:20px 2px;border-top:1px solid rgba(126,178,255,.18)}
+.site-footer strong{font:700 12px Orbitron;letter-spacing:1px}.contact-links{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.contact-link{padding:9px 12px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px;color:#dbe8fa}.contact-link span{font-weight:700;color:white;margin:0 4px}.instagram:hover{border-color:#e879bd}.whatsapp:hover{border-color:#38d98b}
+.copyright{grid-column:1/-1;margin:4px 0 0;text-align:center;color:#73839c;font-size:12px}
+
+/* Shared styles for firmware and utility pages */
+body:not(.home-page){padding:22px 14px;background:rgba(5,10,24,.78)}
+body:not(.home-page) h1{font-size:clamp(18px,3vw,26px);color:#eafaff}
+body:not(.home-page) hr{border:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);margin:18px auto}
+.btn{background:linear-gradient(135deg,#135b83,#244b9b);color:white;min-width:210px;min-height:46px;padding:10px 18px;text-align:center;font:600 16px 'Rajdhani',Arial,sans-serif;letter-spacing:.4px;margin:7px 5px;border:1px solid rgba(88,204,255,.28);transition:.2s;cursor:pointer;border-radius:9px;box-shadow:0 5px 16px rgba(0,0,0,.2)}
+.btn:hover{background:linear-gradient(135deg,#087f9c,#356fe0);border-color:var(--cyan);transform:translateY(-2px)}
+.btn-onln{background:linear-gradient(135deg,#087b68,#159d70)}.btn-onln:hover{background:linear-gradient(135deg,#0a9c82,#22bd85)}
+.btn-toolbox{background:linear-gradient(135deg,#9b3d19,#c34a20)}.btn-toolbox:hover{background:linear-gradient(135deg,#c34a20,#e56a31)}
+.btn-multi{background:linear-gradient(135deg,#7651b9,#3d66c4)}.btn-multi:hover{background:linear-gradient(135deg,#9668e8,#4388ff)}
+#crypto{color:white}
+@media(max-width:700px){body{padding:16px 12px}.brand-header{gap:11px}.status-pill{font-size:8px;padding:7px}.firmware-section{padding:17px}.firmware-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.restore-card{grid-column:auto}.site-footer{grid-template-columns:1fr}.contact-links{justify-content:flex-start}.hero{padding:35px 0 25px}}
+@media(max-width:420px){.firmware-grid{grid-template-columns:1fr}.firmware-card{min-height:100px}.section-note{display:none}.brand-mark{width:48px;height:48px}.hero>p{font-size:16px}}

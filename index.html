@@ -1,141 +1,78 @@
-<!-- © 2026 mansoor0x — PS4 Exploit -->
-<html manifest="cache.appcache">
+<!DOCTYPE html>
+<html lang="id">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>WRGAMEBOX JB11 | PS4 HEN</title>
-    <style>
-        * { box-sizing: border-box; }
-        body {
-            min-height: 100vh; margin: 0; padding: 28px 18px;
-            display: flex; flex-direction: column; align-items: center; justify-content: center;
-            background: radial-gradient(ellipse at 50% 20%, #3b090d 0%, #160609 42%, #050506 100%);
-            color: #f5eeee; font: 14px/1.6 monospace;
-        }
-        .logo { display:block; width:min(62vw, 260px); height:auto; max-height:260px; object-fit:contain; margin:0 auto 12px; filter:drop-shadow(0 0 18px rgba(0,110,255,.22)); }
-        .contacts { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; margin:0 0 22px; color:#e8e8ee; font: bold 12px/1.5 Arial,sans-serif; letter-spacing:.4px; text-align:center; }
-        .contacts span { white-space:nowrap; }
-        .sub { margin: 0 0 22px; color: #b9a6a6; font: 11px Arial, sans-serif; letter-spacing: 3px; text-align: center; }
-        .panel { width: min(100%, 520px); padding: 24px; border: 1px solid #70212a; border-radius: 18px; background: rgba(20,10,12,.88); box-shadow: 0 0 35px rgba(255,25,45,.12), inset 0 0 24px rgba(255,30,45,.04); }
-        #console { min-height: 110px; white-space: pre-wrap; overflow-wrap: anywhere; }
-        .ok { color: #5cff9b; } .bad { color: #ff4b55; } .warn { color: #ffb45c; }
-        .foot { margin-top: 22px; color: #72565a; font-size: 10px; letter-spacing: 2px; text-align: center; }
-    </style>
-    <script>
-    if (window.applicationCache && window.applicationCache.status == 0) {
-        window.location.replace("cache.html");
-    }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="WRGAMEBOX - PS4 Exploit Host dan GoldHEN Multi Firmware.">
+  <title>WRGAMEBOX | PS4 Exploit Host</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <img class="logo" src="wrgamebox-logo.jpg" alt="WRGAMEBOX gaming logo">
-    <div class="contacts">
-        <span>Instagram: @wr_gameboxpadang</span>
-        <span>WhatsApp: 083821345513</span>
-    </div>
-    <div class="sub">PS4 HEN EXPLOIT HOST · JB11</div>
-    <div class="panel"><pre id="console"></pre></div>
-    <div class="foot">WRGAMEBOX · GAMING EXPERIENCE</div>
+<body class="home-page">
+  <main class="home-shell">
+    <header class="brand-header">
+      <div class="brand-mark">WR<span>GB</span></div>
+      <div class="brand-copy">
+        <p class="eyebrow">PLAY • EXPLORE • ENJOY</p>
+        <h1>WRGAMEBOX</h1>
+        <p class="brand-subtitle">PS4 EXPLOIT &amp; GOLDHEN HOST</p>
+      </div>
+      <div class="status-pill"><span></span> HOST READY</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-tag">YOUR CONSOLE. YOUR PLAYGROUND.</div>
+      <h2>Unlock your<br><span>gaming experience.</span></h2>
+      <p>Pilih firmware PS4 kamu untuk membuka halaman exploit yang sesuai.</p>
+    </section>
+
+    <section class="firmware-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">QUICK ACCESS</p><h2>Pilih Firmware</h2></div>
+        <span class="section-note">PS4 EXPLOIT HOST</span>
+      </div>
+      <div class="firmware-grid">
+        <button class="firmware-card featured" onclick="location.href='g2all/index.html'">
+          <span class="card-icon">⚡</span><span class="card-title">GoldHEN Multi FW</span>
+          <span class="card-desc">Auto exploit selection</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="firmware-card" onclick="location.href='505/index.html'">
+          <span class="card-icon">▣</span><span class="card-title">5.05 Firmware</span>
+          <span class="card-desc">Host v2.5</span><span class="card-arrow">↗</span>
+        </button>
+        <a class="firmware-card" href="672goldhen/index.html">
+          <span class="card-icon">▣</span><span class="card-title">6.72 GoldHEN</span>
+          <span class="card-desc">GoldHEN host</span><span class="card-arrow">↗</span>
+        </a>
+        <a class="firmware-card" href="672/index.html">
+          <span class="card-icon">▣</span><span class="card-title">6.72 Firmware</span>
+          <span class="card-desc">Host v3.0</span><span class="card-arrow">↗</span>
+        </a>
+        <a class="firmware-card" href="900goldhen/index.html">
+          <span class="card-icon">▣</span><span class="card-title">9.00 GoldHEN</span>
+          <span class="card-desc">GoldHEN host</span><span class="card-arrow">↗</span>
+        </a>
+        <a class="firmware-card" href="900v3/index.html">
+          <span class="card-icon">▣</span><span class="card-title">9.00 Firmware</span>
+          <span class="card-desc">Host v3.0</span><span class="card-arrow">↗</span>
+        </a>
+        <button class="firmware-card restore-card" onclick="location.href='restore/index.html'">
+          <span class="card-icon">↻</span><span class="card-title">Restore Host</span>
+          <span class="card-desc">Kembalikan host ke panduan pengguna</span><span class="card-arrow">↗</span>
+        </button>
+      </div>
+      <p class="compatibility-note">Kompatibilitas firmware mengikuti versi exploit yang tersedia di setiap menu.</p>
+    </section>
+
+    <footer class="site-footer">
+      <div><p class="eyebrow">CONNECT WITH US</p><strong>WRGAMEBOX PADANG</strong></div>
+      <div class="contact-links">
+        <a class="contact-link instagram" href="https://www.instagram.com/wr_gameboxpadang/" target="_blank" rel="noopener">◎ <span>Instagram</span> @wr_gameboxpadang</a>
+        <a class="contact-link whatsapp" href="https://wa.me/6283821345513" target="_blank" rel="noopener">◉ <span>WhatsApp</span> 083821345513</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> WRGAMEBOX. Built for the gaming community.</p>
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
-<script>
-(function () {
-    var con = document.getElementById("console");
-
-    function print(msg, cls) {
-        var span = document.createElement("span");
-        if (cls) span.className = cls;
-        span.textContent = msg + "\n";
-        con.appendChild(span);
-    }
-
-    var params = new URLSearchParams(location.search);
-
-    // Firmwares with measured kernel table — KEEP IN SYNC with ps4_offsets.js
-    var SUPPORTED = { 1302: 1, 1304: 1, 1350: 1, 1352: 1 };
-
-    var key = null, fwnum = null;
-    var m = /PlayStation\s+4[\/ ](\d+)\.(\d+)/.exec(navigator.userAgent);
-    if (m) {
-        var ms = parseInt(m[2], 16).toString(16);
-        if (ms.length < 2) ms = "0" + ms;
-        key = m[1] + "." + ms;
-        fwnum = parseInt(m[1], 10) * 100 + parseInt(ms, 10);
-    }
-
-    var forced    = params.get("force") === "1";
-    var supported = forced || (fwnum !== null && SUPPORTED[fwnum] === 1);
-
-    print("firmware: " + (key || "unknown"));
-    print("supported: " + (supported ? "yes" : "no"), supported ? "ok" : "bad");
-
-    var target = "jb.html" + location.search;
-
-    function go() {
-        print("loading exploit...", "warn");
-        location.replace(target);
-    }
-
-    function waitForTap(msg, action) {
-        print(msg, "warn");
-        function fire() {
-            window.removeEventListener("click",   fire);
-            window.removeEventListener("keydown", fire);
-            action();
-        }
-        window.addEventListener("click",   fire);
-        window.addEventListener("keydown", fire);
-    }
-
-    if (!supported) {
-        print("UNSUPPORTED FIRMWARE — tap / press X to run anyway", "bad");
-        waitForTap("", go);
-        return;
-    }
-
-    var ac = window.applicationCache;
-    if (!ac || !document.documentElement.hasAttribute("manifest")) {
-        go();
-    } else if (!navigator.onLine) {
-        print("offline — running from cache", "ok");
-        go();
-    } else if (ac.status === ac.IDLE) {
-        print("cached", "ok");
-        go();
-    } else if (ac.status === ac.UPDATEREADY) {
-        try { ac.swapCache(); } catch (e) {}
-        print("update downloaded", "ok");
-        waitForTap("UPDATE READY — tap / press X to reload", function () { location.reload(); });
-    } else {
-        print("checking cache...");
-        ac.addEventListener("downloading",
-            function () { print("caching for offline (first run)..."); }, false);
-        ac.addEventListener("progress", function (e) {
-            if (e && e.total)
-                print("caching " + Math.round((e.loaded / e.total) * 100) + "%");
-        }, false);
-        ac.addEventListener("cached", function () {
-            print("cached for offline use", "ok");
-            waitForTap("CACHED — tap / press X to run", go);
-        }, false);
-        ac.addEventListener("updateready", function () {
-            try { ac.swapCache(); } catch (e) {}
-            print("update downloaded", "ok");
-            waitForTap("UPDATE READY — tap / press X to reload",
-                       function () { location.reload(); });
-        }, false);
-        ac.addEventListener("noupdate", function () {
-            print("cached — offline ready", "ok");
-            go();
-        }, false);
-        ac.addEventListener("error", function () {
-            print("cache unavailable");
-            waitForTap("CACHE FAILED — tap / press X to run anyway", go);
-        }, false);
-        ac.addEventListener("obsolete", function () {
-            print("cache obsolete");
-            waitForTap("CACHE OBSOLETE — tap / press X to run", go);
-        }, false);
-    }
-})();
-</script>
 </html>
